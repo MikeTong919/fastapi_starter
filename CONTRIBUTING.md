@@ -6,7 +6,7 @@ Thanks for your interest in contributing! This guide will help you get started.
 
 ```bash
 # 1. Fork and clone
-git clone https://github.com/YOUR_USERNAME/fastapi_starter.git
+git clone https://github.com/MikeTong919/fastapi_starter.git
 cd fastapi_starter
 
 # 2. One-click setup
